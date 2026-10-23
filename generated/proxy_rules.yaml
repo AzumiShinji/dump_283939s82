@@ -16,6 +16,7 @@ payload:
   - DOMAIN-SUFFIX,arc.net
   - DOMAIN-SUFFIX,awsapps.com
   - DOMAIN-SUFFIX,awsstatic.com
+  - DOMAIN-SUFFIX,bendodson.com
   - DOMAIN-SUFFIX,binarynights.com
   - DOMAIN-SUFFIX,blackscreenrecords.com
   - DOMAIN-SUFFIX,buggregator.dev
