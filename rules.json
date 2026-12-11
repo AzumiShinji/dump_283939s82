@@ -163,6 +163,16 @@
         "perplexity.ai",
         "replicate.com"
       ]
+    },
+    {
+      "name": "claude",
+      "domain_suffix": [
+        "anthropic.com",
+        "claude.ai",
+        "claude.com",
+        "claudemcpcontent.com",
+        "claudeusercontent.com"
+      ]
     }
   ]
 }
