@@ -5,6 +5,7 @@ on:
     branches: [ main ]
     paths:
       - "rules.json"
+      - ".github/workflows/build-clash-rules.yml"
 
 jobs:
   build:
@@ -26,9 +27,11 @@ jobs:
         run: python scripts/convert_rules.py
 
       - name: Install sing-box
+        shell: bash
+        env:
+          SING_BOX_VERSION: "1.14.9"
         run: |
-          VER=$(curl -fsSL https://api.github.com/repos/SagerNet/sing-box/releases/latest | jq -r .tag_name | sed 's/^v//')
-          curl -fsSL "https://github.com/SagerNet/sing-box/releases/download/v${VER}/sing-box-${VER}-linux-amd64.tar.gz" | tar xz --strip-components=1 -C /usr/local/bin "sing-box-${VER}-linux-amd64/sing-box"
+          curl -fsSL "https://github.com/SagerNet/sing-box/releases/download/v${SING_BOX_VERSION}/sing-box-${SING_BOX_VERSION}-linux-amd64.tar.gz" | tar xz --strip-components=1 -C /usr/local/bin "sing-box-${SING_BOX_VERSION}-linux-amd64/sing-box"
 
       - name: Compile SRS
         run: |
